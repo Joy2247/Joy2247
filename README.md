@@ -1,96 +1,33 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Shreyansh Patel — Software &amp; Systems Developer" width="1200">
-</p>
+<img src="./assets/header.svg" width="1200" alt="Shreyansh Patel — Full-stack web applications, edge APIs &amp; campus systems.">
 
-## Shreyansh Patel
+I'm **Shreyansh**, a Computer Science student at **CHRIST University, Pune–Lavasa**. I build full-stack web applications, edge APIs, and practical campus software with TypeScript, React, Next.js, and Node.js.
 
-Computer Science student at **CHRIST University, Pune–Lavasa**. Focused on systems programming, algorithmic simulations, and building clean, performant full-stack software.
+**[GitHub](https://github.com/Joy2247)** · [Get in touch](mailto:shreyansh2368@gmail.com)
 
-<p>
-  <b><a href="https://github.com/Joy2247">GitHub ↗︎</a></b>
-  &nbsp;&nbsp;·&nbsp;&nbsp; <a href="mailto:shreyansh2368@gmail.com">Email</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://linkedin.com">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://leetcode.com">LeetCode</a>
-</p>
+<img src="./assets/terminal.svg" width="1200" alt="Terminal summary: role, focus, stack, and active projects.">
 
-<p align="center">
-  <img src="./assets/terminal-sysinfo.svg" width="100%" alt="Developer Workstation and Diagnostic Readout featuring ASCII Avatar">
-</p>
+## Selected work
 
-<details>
-<summary><b>View High-Resolution Biometric ASCII Telemetry Card</b></summary>
-<br>
-<p align="center">
-  <img src="./assets/ascii-portrait.svg" width="100%" alt="Shreyansh Patel ASCII Portrait Telemetry Matrix">
-</p>
-</details>
+### SkillSwap
+Campus peer skill-exchange platform with a credit-escrow ledger and multi-peer cycle matching. **VisionX 2026 prototype.**
 
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="tactical divider">
-</p>
+<a href="https://github.com/Joy2247/skillswap-campus"><img src="./assets/work-skillswap.svg" width="1200" alt="SkillSwap — Cloudflare Workers, Drizzle ORM, and SQLite/D1 peer skill exchange."></a>
 
-## Developer Specification
+### LavasaCare
+Unified local healthcare platform connecting residents, clinics, and services across Lavasa. **In development.**
 
-```c
-// shreyansh.c — Engineer Profile Configuration
-#include <developer.h>
+<a href="https://github.com/Joy2247/lavasacare-platform"><img src="./assets/work-lavasacare.svg" width="1200" alt="LavasaCare — Next.js 16, React 19, TypeScript, Three.js, and Prisma healthcare platform."></a>
 
-const Developer shreyansh = {
-    .name        = "Shreyansh Patel",
-    .handle      = "Joy2247",
-    .affiliation = "CHRIST University, Pune–Lavasa",
-    .focus       = SYSTEMS | ALGORITHMS | FULL_STACK,
-    .languages   = { "C", "C++", "Python", "TypeScript" },
-    .toolchain   = { "GCC", "GDB", "Make", "Git", "Linux" },
-    .status      = "Ready for Software Engineering Internships"
-};
-```
+### More things I'm building
+- **[CampusTrack](https://github.com/Joy2247/Campus_TRack)** — college bus and shuttle tracking interface for campus transit.
+- **[Campus Learn](https://github.com/Joy2247/campus_learn)** — student academic resource portal for course notes and study guides.
 
-## Selected projects
+## Working with
 
-<p align="center">
-  <a href="https://github.com/Joy2247/lavasacare-platform"><img src="./assets/project-lavasacare.svg" width="410" alt="LavasaCare — healthcare service platform with robust modern architecture and patient-centric user flows. View the repository."></a>
-  <a href="https://github.com/Joy2247/campus_learn"><img src="./assets/project-campuslearn.svg" width="410" alt="Campus Learn — interactive student learning hub for sharing academic resources, notes, and study guides. View the repository."></a>
-  <a href="https://github.com/Joy2247"><img src="./assets/project-algorithms.svg" width="410" alt="Algorithms &amp; Systems — core problem solving, 3D computer graphics engines, and algorithmic optimizations in C and C++. View my repositories."></a>
-  <a href="https://github.com/Joy2247/First-Website"><img src="./assets/project-webtech.svg" width="410" alt="Web Interfaces — foundational web engineering projects with semantic markup and responsive CSS architectures. View the repository."></a>
-</p>
+- **Frontend:** TypeScript, JavaScript, React 19, Next.js 16, Tailwind CSS, Three.js, HTML & CSS
+- **Backend & data:** Node.js, Cloudflare Workers, Prisma, Drizzle ORM, SQLite / Cloudflare D1, Python, C/C++
+- **Tools:** Git, Linux, Bun, Vercel
 
-<details>
-<summary><b>Engineering details for these projects</b></summary>
+## Contact
 
-- **LavasaCare Platform** — Full-stack healthcare service platform built with TypeScript, structured for clinic patient workflows, secure records management, and accessible appointment routing.
-- **Campus Learn** — Student-centered educational resource sharing hub providing rapid access to course materials, categorized study guides, and peer notes.
-- **Algorithms &amp; Systems** — Algorithmic problem solving and graphics simulations, including a real-time mathematical 3D torus rendering engine executing frame-by-frame projection loops in pure C/C++.
-- **Web Interfaces** — Responsive frontend templates and semantic layout architectures engineered for multi-device parity with modern CSS3.
-
-</details>
-
-## Technical Arsenal &amp; Toolchain
-
-**Low-level &amp; systems** &nbsp; `C (C11/C17)` `C++ (C++20)` `GCC` `GDB` `Make` `POSIX APIs`
-
-**Scripting &amp; automation** &nbsp; `Python 3` `Bash` `Zsh` `PowerShell` `Regex`
-
-**Web &amp; full-stack** &nbsp; `TypeScript` `JavaScript` `HTML5` `CSS3` `Tailwind CSS` `REST APIs`
-
-**Environment &amp; tooling** &nbsp; `Linux / WSL2` `Git &amp; GitHub` `VS Code` `Neovim` `Alacritty` `tmux`
-
-## Engineering Telemetry &amp; Metrics
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Joy2247&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=Joy2247&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Joy2247&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-## More repositories
-
-- [**Campus Learn**](https://github.com/Joy2247/campus_learn) — academic notes and community learning portal.
-- [**LavasaCare Platform**](https://github.com/Joy2247/lavasacare-platform) — digital healthcare services prototype.
-- [**First Website Showcase**](https://github.com/Joy2247/First-Website) — responsive web design showcase.
-- [**Donut 3D Engine**](https://github.com/Joy2247/Joy2247) — 16-frame mathematical ASCII torus engine running in C.
-
----
-
-**Contact:** [shreyansh2368@gmail.com](mailto:shreyansh2368@gmail.com) &nbsp; · &nbsp; Pune, India
+Open to software engineering internships and scoped full-stack collaborations. Reach out at **[shreyansh2368@gmail.com](mailto:shreyansh2368@gmail.com)**.
